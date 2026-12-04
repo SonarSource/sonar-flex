@@ -32,9 +32,10 @@ jobs:
 
       - &mise
         name: Setup mise
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+        uses: SonarSource/mise-action-wrapper@058f4c006a2dd0dc3152f37d019bae6c65093b59 # 2.2.0
         with:
           version: 2026.9.12
+          persist_github_token: false
 
       - name: Build with Maven
         id: build
@@ -136,10 +137,10 @@ jobs:
       - *checkout
       - &mise_no_cache
         name: Setup mise
-        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
+        uses: SonarSource/mise-action-wrapper@058f4c006a2dd0dc3152f37d019bae6c65093b59 # 2.2.0
         with:
           version: 2026.9.12
-          cache_save: false
+          persist_github_token: false
       - &download_jar
         name: Download plugin JAR
         uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2

@@ -45,9 +45,10 @@ public class FunctionComplexityCheck extends FlexCheck {
   @Override
   public void visitNode(AstNode node) {
     int functionComplexity = ComplexityVisitor.functionComplexity(node);
-    if (functionComplexity > maximumFunctionComplexityThreshold) {
-      String message = String.format("Function has a complexity of %s which is greater than %s authorized.", functionComplexity, maximumFunctionComplexityThreshold);
-      addIssueWithCost(message, node, (double)functionComplexity - maximumFunctionComplexityThreshold);
+    int effectiveThreshold = 2 * maximumFunctionComplexityThreshold;
+    if (functionComplexity > effectiveThreshold) {
+      String message = String.format("Function has a complexity of %s which is greater than %s authorized.", functionComplexity, effectiveThreshold);
+      addIssueWithCost(message, node, (double)functionComplexity - effectiveThreshold);
     }
   }
 

@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class ActionScript2CheckTest {
+class ActionScript2CheckTest {
 
   private final ActionScript2Check check = new ActionScript2Check();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/ActionScript2.as"), check);
   }
 

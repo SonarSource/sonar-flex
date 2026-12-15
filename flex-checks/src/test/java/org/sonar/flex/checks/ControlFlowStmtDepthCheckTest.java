@@ -19,17 +19,17 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class ControlFlowStmtDepthCheckTest {
+class ControlFlowStmtDepthCheckTest {
 
   private ControlFlowStmtDepthCheck check = new ControlFlowStmtDepthCheck();
 
   @Test
-  public void testDefault() {
+  void testDefault() {
     FlexVerifier.verify(new File("src/test/resources/checks/NestedIfDepth.as"), check);
   }
 
   @Test
-  public void testCustomDepth() {
+  void testCustomDepth() {
     check.max = 1;
 
     FlexVerifier.verify(new File("src/test/resources/checks/NestedIfDepth-1.as"), check);

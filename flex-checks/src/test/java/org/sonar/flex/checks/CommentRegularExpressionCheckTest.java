@@ -22,10 +22,10 @@ import org.junit.jupiter.api.Test;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertThrows;
 
-public class CommentRegularExpressionCheckTest {
+class CommentRegularExpressionCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     CommentRegularExpressionCheck check = new CommentRegularExpressionCheck();
 
     check.regularExpression = "(?i).*TODO.*";
@@ -35,12 +35,12 @@ public class CommentRegularExpressionCheckTest {
   }
 
   @Test
-  public void test_default_regex() {
+  void test_default_regex() {
     FlexVerifier.verifyNoIssue(new File("src/test/resources/checks/CommentRegularExpressionDefault.as"), new CommentRegularExpressionCheck());
   }
 
   @Test
-  public void test_bad_regex() {
+  void test_bad_regex() {
     CommentRegularExpressionCheck check = new CommentRegularExpressionCheck();
 
     check.regularExpression = "[a-z";

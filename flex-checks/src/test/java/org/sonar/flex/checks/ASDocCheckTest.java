@@ -27,12 +27,12 @@ public class ASDocCheckTest {
   protected ASDocCheck check = new ASDocCheck();
 
   @Test
-  public void test_default() {
+  void test_default() {
     FlexVerifier.verify(TEST_FILE, check);
   }
 
   @Test
-  public void test_all_off() throws IllegalAccessException {
+  void test_all_off() throws IllegalAccessException {
     deactivateAll();
 
     FlexVerifier.verifyNoIssueIgnoringExpected(TEST_FILE, check);

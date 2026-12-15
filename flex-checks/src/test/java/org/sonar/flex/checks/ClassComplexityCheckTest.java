@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class ClassComplexityCheckTest {
+class ClassComplexityCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     ClassComplexityCheck check = new ClassComplexityCheck();
     check.setMaximumClassComplexityThreshold(1);
 

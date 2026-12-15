@@ -19,23 +19,23 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class ClassWithTooManyFieldsCheckTest {
+class ClassWithTooManyFieldsCheckTest {
 
   private ClassWithTooManyFieldsCheck check = new ClassWithTooManyFieldsCheck();
 
   @Test
-  public void testDefault() {
+  void testDefault() {
     FlexVerifier.verifyNoIssue(new File("src/test/resources/checks/ClassWithTooManyFields.as"), check);
   }
 
   @Test
-  public void custom_maximum_field_threshold() {
+  void custom_maximum_field_threshold() {
     check.maximumFieldThreshold = 5;
     FlexVerifier.verify(new File("src/test/resources/checks/ClassWithTooManyFields-5.as"), check);
   }
 
   @Test
-  public void custom_both_parameters() {
+  void custom_both_parameters() {
     check.maximumFieldThreshold = 2;
     check.countNonpublicFields = false;
 

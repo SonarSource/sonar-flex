@@ -33,13 +33,13 @@ import org.sonar.api.server.rule.RulesDefinitionAnnotationLoader;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.fail;
 
-public class CheckListTest {
+class CheckListTest {
 
   /**
    * Enforces that each check declared in list.
    */
   @Test
-  public void count() throws IOException {
+  void count() throws IOException {
     Path path = FileSystems.getDefault().getPath("src/main/java/org/sonar/flex/checks/");
     try (Stream<Path> stream = Files.list(path).filter(file -> file.getFileName().toString().endsWith("Check.java"))) {
       assertThat(CheckList.getChecks()).hasSize((int) stream.count());
@@ -50,7 +50,7 @@ public class CheckListTest {
    * Enforces that each check has plain_text_header, name and description.
    */
   @Test
-  public void test() throws IOException {
+  void test() throws IOException {
     List<Class<?>> checks = CheckList.getChecks();
 
     for (Class cls : checks) {

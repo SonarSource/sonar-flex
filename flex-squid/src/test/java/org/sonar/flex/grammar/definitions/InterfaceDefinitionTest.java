@@ -21,12 +21,12 @@ import org.sonar.flex.FlexGrammar;
 import org.sonar.sslr.parser.LexerlessGrammar;
 import org.sonar.sslr.tests.Assertions;
 
-public class InterfaceDefinitionTest {
+class InterfaceDefinitionTest {
 
   private final LexerlessGrammar g = FlexGrammar.createGrammar();
 
   @Test
-  public void bsaicInterface() {
+  void bsaicInterface() {
     Assertions.assertThat(g.rule(FlexGrammar.INTERFACE_DEF))
       .matches("interface a {}")
       .matches("interface a extends b {}")

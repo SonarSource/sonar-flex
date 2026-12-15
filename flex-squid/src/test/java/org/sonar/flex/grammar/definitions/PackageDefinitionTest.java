@@ -26,7 +26,7 @@ public class PackageDefinitionTest {
   private final LexerlessGrammar g = FlexGrammar.createGrammar();
 
   @Test
-  public void emptyPackage() {
+  void emptyPackage() {
     Assertions.assertThat(g.rule(FlexGrammar.PACKAGE_DEF))
       .matches("package p {}")
       .matches("package   parent.child {   }")

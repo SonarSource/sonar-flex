@@ -21,12 +21,12 @@ import org.sonar.flex.FlexGrammar;
 import org.sonar.sslr.parser.LexerlessGrammar;
 import org.sonar.sslr.tests.Assertions;
 
-public class PostfixExpressionTest {
+class PostfixExpressionTest {
 
   private LexerlessGrammar g = FlexGrammar.createGrammar();
 
   @Test
-  public void postfixExpression() {
+  void postfixExpression() {
     Assertions.assertThat(g.rule(FlexGrammar.POSTFIX_EXPR))
       .matches("new a()")
       .matches("new a")

@@ -24,10 +24,10 @@ import org.sonar.scanner.plugin.api.impl.config.MapSettings;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-public class FlexTest {
+class FlexTest {
 
   @Test
-  public void testGetFileSuffixes() {
+  void testGetFileSuffixes() {
     MapSettings settings = new MapSettings();
     Configuration config = new ConfigurationBridge(settings);
     Flex flex = new Flex(config);

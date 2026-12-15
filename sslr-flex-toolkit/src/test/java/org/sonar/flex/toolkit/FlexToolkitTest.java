@@ -20,10 +20,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-public class FlexToolkitTest {
+class FlexToolkitTest {
 
   @Test
-  public void test() {
+  void test() {
     assertThat(FlexToolkit.getTokenizers()).hasSize(5);
   }
 

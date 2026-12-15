@@ -23,7 +23,7 @@ class TooManyLinesInFunctionCheckTest {
   private TooManyLinesInFunctionCheck check = new TooManyLinesInFunctionCheck();
 
   @Test
-  void testDefault() throws Exception {
+  void testDefault() {
     FlexVerifier.verifyNoIssueIgnoringExpected(new File("src/test/resources/checks/TooManyLinesInFunction.as"), check);
   }
 

@@ -21,12 +21,12 @@ import org.sonar.flex.FlexGrammar;
 import org.sonar.sslr.parser.LexerlessGrammar;
 import org.sonar.sslr.tests.Assertions;
 
-public class NamespaceDefinitionTest {
+class NamespaceDefinitionTest {
 
   private final LexerlessGrammar g = FlexGrammar.createGrammar();
 
   @Test
-  public void classWithStaticAtribute() {
+  void classWithStaticAtribute() {
     Assertions.assertThat(g.rule(FlexGrammar.NAMESPACE_DEF))
       .matches("namespace a")
       .matches("namespace a = b");

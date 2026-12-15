@@ -21,12 +21,12 @@ import org.sonar.flex.FlexGrammar;
 import org.sonar.sslr.parser.LexerlessGrammar;
 import org.sonar.sslr.tests.Assertions;
 
-public class BinaryExpressionTest {
+class BinaryExpressionTest {
 
   private final LexerlessGrammar g = FlexGrammar.createGrammar();
 
   @Test
-  public void multiplicative() {
+  void multiplicative() {
     Assertions.assertThat(g.rule(FlexGrammar.MULTIPLICATIVE_EXPR))
       .matches("a * b")
       .matches("a / b")
@@ -34,7 +34,7 @@ public class BinaryExpressionTest {
   }
 
   @Test
-  public void additive() {
+  void additive() {
     Assertions.assertThat(g.rule(FlexGrammar.ADDITIVE_EXPR))
       .matches("a + b")
       .matches("a - b")
@@ -43,7 +43,7 @@ public class BinaryExpressionTest {
   }
 
   @Test
-  public void shift() {
+  void shift() {
     Assertions.assertThat(g.rule(FlexGrammar.SHIFT_EXPR))
       .matches("a << b")
       .matches("a >> b")
@@ -51,7 +51,7 @@ public class BinaryExpressionTest {
   }
 
   @Test
-  public void relational() {
+  void relational() {
     Assertions.assertThat(g.rule(FlexGrammar.RELATIONAL_EXPR))
       .matches("a <= b")
       .matches("a >= b")
@@ -69,7 +69,7 @@ public class BinaryExpressionTest {
   }
 
   @Test
-  public void equality() {
+  void equality() {
     Assertions.assertThat(g.rule(FlexGrammar.EQUALITY_EXPR))
       .matches("a !== b")
       .matches("a === b")
@@ -82,7 +82,7 @@ public class BinaryExpressionTest {
   }
 
   @Test
-  public void bitewise() {
+  void bitewise() {
     Assertions.assertThat(g.rule(FlexGrammar.BITEWISE_AND_EXPR))
       .matches("a & b");
 
@@ -94,7 +94,7 @@ public class BinaryExpressionTest {
   }
 
   @Test
-  public void logical() {
+  void logical() {
     Assertions.assertThat(g.rule(FlexGrammar.LOGICAL_AND_EXPR))
       .matches("a && b")
       .matches("a and b");

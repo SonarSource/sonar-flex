@@ -10,13 +10,16 @@ its diff contains.
 Enable auto-merge only for a PR that meets all of these conditions:
 
 - Its author is the SonarQube Remediation Agent (GitHub account `sonarqube-agent[bot]`).
+- It is open, ready for review (not a draft), comes from this repository (not a fork) and targets
+  `master`.
 - Gitar's own whole-PR risk assessment of the latest commit is **Low risk**. If no risk
   assessment is available, this condition is not met.
-- Gitar's review has no unresolved findings.
-- Gitar has approved it.
-- It does not modify any file under `.gitar/`, `.github/` or `.claude/`, nor the files
-  `.mcp.json`, `.gitmodules` or `mise.toml`.
-- It is not a draft.
+- Gitar's review of the latest commit has no unresolved findings.
+- Gitar has approved the latest commit. An approval or a clean review of an earlier commit does not
+  count.
+- It does not modify any file under `.gitar/`, `.github/`, `.githooks/` or `.claude/`, any
+  `AGENTS.md` or `CLAUDE.md` file at any depth, nor the files `.mcp.json`, `.gitmodules` or
+  `mise.toml`.
 
 If auto-merge is already enabled and a new commit or comment makes any condition false (for
 example, the risk rises to Medium or High), disable auto-merge. Re-check the conditions on

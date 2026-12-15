@@ -9,11 +9,16 @@ other. Do not auto-approve a PR that matches neither profile; leave it to a huma
 A PR is safe to auto-approve when all of the following are true:
 
 - It was opened by the Remediation Agent's production bot, `sonarqube-agent[bot]`.
-- Gitar's own whole-PR risk assessment is **Low risk**. If no risk assessment is available, this
-  criterion is not met.
-- The PR does not modify any file under `.gitar/`, `.github/` or `.claude/`, nor the files `.mcp.json`,
-  `.gitmodules` or `mise.toml`. PRs touching these paths are never auto-approved, regardless of
-  risk rating.
+- It is open, ready for review (not a draft), comes from this repository (not a fork) and targets
+  `master`.
+- Gitar's own whole-PR risk assessment of the current head is **Low risk**. If no risk assessment is
+  available, this criterion is not met.
+- Review evidence for the current head explicitly reports a non-blocking verdict and zero unresolved
+  non-informational findings. The review of the current head is complete. An absent finding count or
+  missing review result does not establish a clean review.
+- The PR does not modify any file under `.gitar/`, `.github/`, `.githooks/` or `.claude/`, any
+  `AGENTS.md` or `CLAUDE.md` file at any depth, nor the files `.mcp.json`, `.gitmodules` or
+  `mise.toml`. PRs touching these paths are never auto-approved, regardless of risk rating.
 
 Do not auto-approve a `sonarqube-agent[bot]` PR at any other risk rating.
 

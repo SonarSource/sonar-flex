@@ -19,11 +19,11 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class LabelPlacementCheckTest {
+class LabelPlacementCheckTest {
 
   private LabelPlacementCheck check = new LabelPlacementCheck();
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/LabelPlacement.as"), check);
   }
 }

@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class FunctionSinglePointOfExitCheckTest {
+class FunctionSinglePointOfExitCheckTest {
 
   private FunctionSinglePointOfExitCheck check = new FunctionSinglePointOfExitCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/FunctionSinglePointOfExit.as"), check);
   }
 

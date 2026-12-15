@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class FunctionComplexityCheckTest {
+class FunctionComplexityCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     FunctionComplexityCheck check = new FunctionComplexityCheck();
     // Function complexity can't be less than 1
     check.setMaximumFunctionComplexityThreshold(0);

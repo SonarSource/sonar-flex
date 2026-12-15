@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class ManagedEventTagWithEventCheckTest {
+class ManagedEventTagWithEventCheckTest {
 
   private ManagedEventTagWithEventCheck check = new ManagedEventTagWithEventCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/ManagedEventTagWithEvent.as"), check);
   }
 }

@@ -19,17 +19,17 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class FieldNameCheckTest {
+class FieldNameCheckTest {
 
   private FieldNameCheck check = new FieldNameCheck();
 
   @Test
-  public void defaults(){
+  void defaults(){
     FlexVerifier.verify(new File("src/test/resources/checks/FieldName.as"), check);
   }
 
   @Test
-  public void custom() {
+  void custom() {
     check.format = "[a-z][a-zA-Z]+";
 
     FlexVerifier.verify(new File("src/test/resources/checks/FieldName-custom.as"), check);

@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class OneStatementPerLineCheckTest {
+class OneStatementPerLineCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     OneStatementPerLineCheck check = new OneStatementPerLineCheck();
 
     FlexVerifier.verify(new File("src/test/resources/checks/OneStatementPerLine.as"), check);

@@ -19,17 +19,17 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class FunctionNameCheckTest {
+class FunctionNameCheckTest {
 
   private FunctionNameCheck check = new FunctionNameCheck();
 
   @Test
-  public void defaultFormat() {
+  void defaultFormat() {
     FlexVerifier.verify(new File("src/test/resources/checks/FunctionName.as"), check);;
   }
 
   @Test
-  public void custom() {
+  void custom() {
     check.format = "^[A-Z][a-zA-Z0-9]*$";
     FlexVerifier.verify(new File("src/test/resources/checks/FunctionName-custom.as"), check);
   }

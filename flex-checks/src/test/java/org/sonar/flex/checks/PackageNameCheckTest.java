@@ -19,17 +19,17 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class PackageNameCheckTest {
+class PackageNameCheckTest {
 
   private PackageNameCheck check = new PackageNameCheck();
 
   @Test
-  public void defaults() {
+  void defaults() {
     FlexVerifier.verify(new File("src/test/resources/checks/PackageName.as"), check);
   }
 
   @Test
-  public void custom() {
+  void custom() {
     check.format = "^[a-z]+(\\.[A-Z][a-z0-9]*)*$";
     FlexVerifier.verify(new File("src/test/resources/checks/PackageName-custom.as"), check);
   }

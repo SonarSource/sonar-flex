@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class InstantiationInLoopCheckTest {
+class InstantiationInLoopCheckTest {
 
   private InstantiationInLoopCheck check = new InstantiationInLoopCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/InstantiationInLoop.as"), check);
   }
 }

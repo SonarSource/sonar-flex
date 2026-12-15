@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class LineLengthCheckTest {
+class LineLengthCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     LineLengthCheck check = new LineLengthCheck();
     check.maximumLineLength = 100;
 

@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class PrivateStaticConstLoggerCheckTest {
+class PrivateStaticConstLoggerCheckTest {
 
   private PrivateStaticConstLoggerCheck check = new PrivateStaticConstLoggerCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/PrivateStaticConstLogger.as"), check);
   }
 }

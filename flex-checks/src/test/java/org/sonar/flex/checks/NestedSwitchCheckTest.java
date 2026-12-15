@@ -19,7 +19,7 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class NestedSwitchCheckTest {
+class NestedSwitchCheckTest {
 
   private NestedSwitchCheck check = new NestedSwitchCheck();
 

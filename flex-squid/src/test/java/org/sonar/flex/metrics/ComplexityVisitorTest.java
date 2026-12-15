@@ -25,47 +25,47 @@ import org.sonar.sslr.parser.LexerlessGrammar;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
-public class ComplexityVisitorTest {
+class ComplexityVisitorTest {
 
   private Parser<LexerlessGrammar> parser = FlexParser.create(StandardCharsets.UTF_8);
 
   @Test
-  public void simple_statement() {
+  void simple_statement() {
     assertThat(complexity("a = 1;")).isZero();
   }
 
   @Test
-  public void and_operator() {
+  void and_operator() {
     assertThat(complexity("a == x && y;")).isEqualTo(1);
   }
 
   @Test
-  public void or_operator() {
+  void or_operator() {
     assertThat(complexity("a = x || y;")).isEqualTo(1);
   }
 
   @Test
-  public void if_statement() {
+  void if_statement() {
     assertThat(complexity("if (x) { a = 1; }")).isEqualTo(1);
   }
 
   @Test
-  public void while_statement() {
+  void while_statement() {
     assertThat(complexity("while(x) { a = 1; }")).isEqualTo(1);
   }
 
   @Test
-  public void for_statement() {
+  void for_statement() {
     assertThat(complexity("for (i = 1; i < x; i++) {}")).isEqualTo(1);
   }
 
   @Test
-  public void function_definition() {
+  void function_definition() {
     assertThat(complexity("function f() {}")).isEqualTo(1);
   }
 
   @Test
-  public void nested_function_definition() {
+  void nested_function_definition() {
     assertThat(complexity("function f() { function nested() { x = a && b; } }")).isEqualTo(3);
     assertThat(functionComplexity("function f() { function nested() { x = a && b; } }")).isEqualTo(1);
     assertThat(functionComplexity("function f() { x = a && b; }")).isEqualTo(2);

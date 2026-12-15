@@ -21,39 +21,39 @@ import org.sonar.flex.FlexGrammar;
 import org.sonar.sslr.parser.LexerlessGrammar;
 import org.sonar.sslr.tests.Assertions;
 
-public class PrimaryExpressionTest {
+class PrimaryExpressionTest {
 
   private final LexerlessGrammar g = FlexGrammar.createGrammar();
 
   @Test
-  public void string() {
+  void string() {
     Assertions.assertThat(g.rule(FlexGrammar.PRIMARY_EXPR))
       .matches("\"Sonar source\"");
   }
 
   @Test
-  public void reservedNamespace() {
+  void reservedNamespace() {
     Assertions.assertThat(g.rule(FlexGrammar.PRIMARY_EXPR))
       .matches("internal")
       .matches("private::identifier");
   }
 
   @Test
-  public void emptyArrayInitialiser() {
+  void emptyArrayInitialiser() {
     Assertions.assertThat(g.rule(FlexGrammar.PRIMARY_EXPR))
       .matches("[]")
       .matches("[   ]");
   }
 
   @Test
-  public void emptyObjectInitialiser() {
+  void emptyObjectInitialiser() {
     Assertions.assertThat(g.rule(FlexGrammar.PRIMARY_EXPR))
       .matches("{}")
       .matches("{   }");
   }
 
   @Test
-  public void filledObjectInitialiser() {
+  void filledObjectInitialiser() {
     Assertions.assertThat(g.rule(FlexGrammar.PRIMARY_EXPR))
       .matches("{ FirstName : \"John\", LastName: \"Smith\"}")
       .matches("{ Age : 43}");

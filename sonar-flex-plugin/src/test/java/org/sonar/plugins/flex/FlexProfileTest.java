@@ -26,10 +26,10 @@ import static org.sonar.api.server.profile.BuiltInQualityProfilesDefinition.Buil
 import static org.sonar.api.server.profile.BuiltInQualityProfilesDefinition.BuiltInQualityProfile;
 import static org.sonar.api.server.profile.BuiltInQualityProfilesDefinition.Context;
 
-public class FlexProfileTest {
+class FlexProfileTest {
 
   @Test
-  public void should_create_sonar_way_profile() {
+  void should_create_sonar_way_profile() {
     Context context = new Context();
 
     FlexProfile definition = new FlexProfile();

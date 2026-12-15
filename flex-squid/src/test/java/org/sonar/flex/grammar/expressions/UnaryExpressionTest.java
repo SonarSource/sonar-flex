@@ -21,12 +21,12 @@ import org.sonar.flex.FlexGrammar;
 import org.sonar.sslr.parser.LexerlessGrammar;
 import org.sonar.sslr.tests.Assertions;
 
-public class UnaryExpressionTest {
+class UnaryExpressionTest {
 
   private final LexerlessGrammar g = FlexGrammar.createGrammar();
 
   @Test
-  public void unary() {
+  void unary() {
     Assertions.assertThat(g.rule(FlexGrammar.UNARY_EXPR))
       .matches("a")
       .matches("delete a")

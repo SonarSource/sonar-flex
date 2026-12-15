@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class SwitchWithoutDefaultCheckTest {
+class SwitchWithoutDefaultCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     SwitchWithoutDefaultCheck check = new SwitchWithoutDefaultCheck();
 
     FlexVerifier.verify(new File("src/test/resources/checks/SwitchWithoutDefault.as"), check);

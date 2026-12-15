@@ -22,12 +22,12 @@ import org.sonar.sslr.parser.LexerlessGrammar;
 import static org.fest.assertions.Assertions.assertThat;
 import static org.sonar.sslr.tests.Assertions.assertThat;
 
-public class FlexKeywordTest {
+class FlexKeywordTest {
 
   private final LexerlessGrammar g = FlexGrammar.createGrammar();
 
   @Test
-  public void test() {
+  void test() {
     assertThat(g.rule(FlexGrammar.KEYWORDS))
       .notMatches("break2");
 

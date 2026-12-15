@@ -21,17 +21,17 @@ import org.junit.jupiter.api.Test;
 import org.sonar.flex.checks.ASDocCheckTest;
 import org.sonar.flex.checks.FlexVerifier;
 
-public class ASDocMemberCheckTest extends ASDocCheckTest {
+class ASDocMemberCheckTest extends ASDocCheckTest {
 
   @Test
-  public void custom_only_properties_property_on() throws IllegalAccessException {
+  void custom_only_properties_property_on() throws IllegalAccessException {
     activeOnly("properties");
 
     FlexVerifier.verify(new File("src/test/resources/checks/ASDoc-properties.as"), check);
   }
 
   @Test
-  public void custom_only_methods() throws IllegalAccessException {
+  void custom_only_methods() throws IllegalAccessException {
     activeOnly("methods");
 
     FlexVerifier.verify(new File("src/test/resources/checks/ASDoc-methods.as"), check);

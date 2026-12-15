@@ -20,12 +20,12 @@ import org.junit.jupiter.api.Test;
 import org.sonar.sslr.parser.LexerlessGrammar;
 import org.sonar.sslr.tests.Assertions;
 
-public class HelloWorldTest {
+class HelloWorldTest {
 
   private final LexerlessGrammar g = FlexGrammar.createGrammar();
 
   @Test
-  public void helloWorld() {
+  void helloWorld() {
     Assertions.assertThat(g.rule(FlexGrammar.PROGRAM))
       .matches("package{ "
             + "   import flash.display.Sprite;\n"

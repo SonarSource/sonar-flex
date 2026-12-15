@@ -20,10 +20,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.fest.assertions.Assertions.assertThat;
 
-public class FlexPunctuatorTest {
+class FlexPunctuatorTest {
 
   @Test
-  public void test() {
+  void test() {
     assertThat(FlexPunctuator.values().length).isEqualTo(51);
   }
 

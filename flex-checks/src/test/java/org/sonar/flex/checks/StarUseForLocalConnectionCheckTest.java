@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class StarUseForLocalConnectionCheckTest {
+class StarUseForLocalConnectionCheckTest {
 
   private StarUseForLocalConnectionCheck check = new StarUseForLocalConnectionCheck();
 
   @Test
-  public void test() {
+  void test() {
   FlexVerifier.verify(new File("src/test/resources/checks/StarUseForLocalConnection.as"), check);
   }
 

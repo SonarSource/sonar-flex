@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class TraceUseCheckTest {
+class TraceUseCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     TraceUseCheck check = new TraceUseCheck();
 
     FlexVerifier.verify(new File("src/test/resources/checks/TraceUse.as"), check);

@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class WithStatementCheckTest {
+class WithStatementCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     WithStatementCheck check = new WithStatementCheck();
 
     FlexVerifier.verify(new File("src/test/resources/checks/WithStatement.as"), check);

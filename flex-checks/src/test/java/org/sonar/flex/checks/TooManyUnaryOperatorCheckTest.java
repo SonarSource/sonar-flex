@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class TooManyUnaryOperatorCheckTest {
+class TooManyUnaryOperatorCheckTest {
 
   private TooManyUnaryOperatorCheck check = new TooManyUnaryOperatorCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/TooManyUnaryOperator.as"), check);
   }
 }

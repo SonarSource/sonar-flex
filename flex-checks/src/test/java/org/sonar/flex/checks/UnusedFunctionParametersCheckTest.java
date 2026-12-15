@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class UnusedFunctionParametersCheckTest {
+class UnusedFunctionParametersCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     UnusedFunctionParametersCheck check = new UnusedFunctionParametersCheck();
 
     FlexVerifier.verify(new File("src/test/resources/checks/UnusedFunctionParameters.as"), check);

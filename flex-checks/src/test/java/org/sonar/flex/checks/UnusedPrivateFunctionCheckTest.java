@@ -19,7 +19,7 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class UnusedPrivateFunctionCheckTest {
+class UnusedPrivateFunctionCheckTest {
 
   private UnusedPrivateFunctionCheck check = new UnusedPrivateFunctionCheck();
 

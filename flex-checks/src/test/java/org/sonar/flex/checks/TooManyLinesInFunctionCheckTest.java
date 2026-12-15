@@ -19,16 +19,16 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class TooManyLinesInFunctionCheckTest {
+class TooManyLinesInFunctionCheckTest {
   private TooManyLinesInFunctionCheck check = new TooManyLinesInFunctionCheck();
 
   @Test
-  public void testDefault() throws Exception {
+  void testDefault() throws Exception {
     FlexVerifier.verifyNoIssueIgnoringExpected(new File("src/test/resources/checks/TooManyLinesInFunction.as"), check);
   }
 
   @Test
-  public void custom() {
+  void custom() {
     check.max = 3;
     FlexVerifier.verify(new File("src/test/resources/checks/TooManyLinesInFunction.as"), check);
   }

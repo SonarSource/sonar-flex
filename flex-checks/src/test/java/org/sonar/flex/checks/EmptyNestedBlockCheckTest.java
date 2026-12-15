@@ -23,7 +23,7 @@ class EmptyNestedBlockCheckTest {
   private EmptyNestedBlockCheck check = new EmptyNestedBlockCheck();
 
   @Test
-  void test() throws Exception {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/EmptyNestedBlock.as"), check);
   }
 }

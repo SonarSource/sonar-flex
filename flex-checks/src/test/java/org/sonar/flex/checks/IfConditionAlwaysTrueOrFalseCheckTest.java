@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class IfConditionAlwaysTrueOrFalseCheckTest {
+class IfConditionAlwaysTrueOrFalseCheckTest {
 
   private IfConditionAlwaysTrueOrFalseCheck check = new IfConditionAlwaysTrueOrFalseCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/IfConditionAlwaysTrueOrFalse.as"), check);
   }
 

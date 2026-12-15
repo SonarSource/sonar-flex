@@ -19,17 +19,17 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class FunctionWithTooManyParametersCheckTest {
+class FunctionWithTooManyParametersCheckTest {
 
   private FunctionWithTooManyParametersCheck check = new FunctionWithTooManyParametersCheck();
 
   @Test
-  public void defaults() {
+  void defaults() {
     FlexVerifier.verify(new File("src/test/resources/checks/FunctionWithTooManyParameters.as"), check);
   }
 
   @Test
-  public void custom() {
+  void custom() {
     check.max = 4;
     FlexVerifier.verify(new File("src/test/resources/checks/FunctionWithTooManyParameters-custom.as"), check);
   }

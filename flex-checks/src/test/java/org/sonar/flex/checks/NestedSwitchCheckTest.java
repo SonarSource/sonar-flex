@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class NestedSwitchCheckTest {
+class NestedSwitchCheckTest {
 
   private NestedSwitchCheck check = new NestedSwitchCheck();
 
   @Test
-  public void defaultFormat() {
+  void defaultFormat() {
     FlexVerifier.verify(new File("src/test/resources/checks/NestedSwitch.as"), check);
   }
 

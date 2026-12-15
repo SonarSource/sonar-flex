@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class NonEmptyCaseWithoutBreakCheckTest {
+class NonEmptyCaseWithoutBreakCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     NonEmptyCaseWithoutBreakCheck check = new NonEmptyCaseWithoutBreakCheck();
 
     FlexVerifier.verify(new File("src/test/resources/checks/NonEmptyCaseWithoutBreak.as"), check);

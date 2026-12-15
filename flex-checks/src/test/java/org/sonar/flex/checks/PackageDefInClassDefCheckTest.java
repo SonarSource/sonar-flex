@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class PackageDefInClassDefCheckTest {
+class PackageDefInClassDefCheckTest {
 
   private PackageDefInClassDefCheck check = new PackageDefInClassDefCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/PackageDefInClassDef.as"), check);
   }
 }

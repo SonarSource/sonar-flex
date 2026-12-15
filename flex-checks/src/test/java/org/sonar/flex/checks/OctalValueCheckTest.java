@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class OctalValueCheckTest {
+class OctalValueCheckTest {
 
   private OctalValueCheck check = new OctalValueCheck();
 
   @Test
-  public void test(){
+  void test(){
     FlexVerifier.verify(new File("src/test/resources/checks/OctalValue.as"), check);
   }
 }

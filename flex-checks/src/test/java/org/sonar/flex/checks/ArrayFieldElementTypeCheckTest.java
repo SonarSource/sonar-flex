@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class ArrayFieldElementTypeCheckTest {
+class ArrayFieldElementTypeCheckTest {
 
   private ArrayFieldElementTypeCheck check = new ArrayFieldElementTypeCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/ArrayFieldElementType.as"), check);
   }
 }

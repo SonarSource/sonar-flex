@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class EmptyMethodCheckTest {
+class EmptyMethodCheckTest {
 
   private EmptyMethodCheck check = new EmptyMethodCheck();
 
   @Test
-  public void defaults() {
+  void defaults() {
     FlexVerifier.verify(new File("src/test/resources/checks/EmptyMethod.as"), check);
   }
 

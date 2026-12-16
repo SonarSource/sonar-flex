@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class ConstructorNotLightweightCheckTest {
+class ConstructorNotLightweightCheckTest {
 
   private ConstructorNotLightweightCheck check = new ConstructorNotLightweightCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/ConstructorNotLightweight.as"), check);
   }
 }

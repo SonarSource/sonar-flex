@@ -19,10 +19,10 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class CommentedCodeCheckTest {
+class CommentedCodeCheckTest {
 
   @Test
-  public void test() {
+  void test() {
     CommentedCodeCheck check = new CommentedCodeCheck();
 
     FlexVerifier.verify(new File("src/test/resources/checks/CommentedCode.as"), check);

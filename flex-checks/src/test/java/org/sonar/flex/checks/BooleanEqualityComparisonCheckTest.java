@@ -19,12 +19,12 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class BooleanEqualityComparisonCheckTest {
+class BooleanEqualityComparisonCheckTest {
 
   private BooleanEqualityComparisonCheck check = new BooleanEqualityComparisonCheck();
 
   @Test
-  public void test() {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/BooleanEqualityComparison.as"), check);
   }
 }

@@ -19,17 +19,17 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class ConstantNameCheckTest {
+class ConstantNameCheckTest {
 
   private ConstantNameCheck check = new ConstantNameCheck();
 
   @Test
-  public void defaults(){
+  void defaults(){
     FlexVerifier.verify(new File("src/test/resources/checks/ConstantName.as"), check);
   }
 
   @Test
-  public void custom() {
+  void custom() {
     check.format = "[A-Z]+[0-9]+";
 
     FlexVerifier.verify(new File("src/test/resources/checks/ConstantName-custom.as"), check);

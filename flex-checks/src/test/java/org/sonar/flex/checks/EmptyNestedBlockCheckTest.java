@@ -19,11 +19,11 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class EmptyNestedBlockCheckTest {
+class EmptyNestedBlockCheckTest {
   private EmptyNestedBlockCheck check = new EmptyNestedBlockCheck();
 
   @Test
-  public void test() throws Exception {
+  void test() {
     FlexVerifier.verify(new File("src/test/resources/checks/EmptyNestedBlock.as"), check);
   }
 }

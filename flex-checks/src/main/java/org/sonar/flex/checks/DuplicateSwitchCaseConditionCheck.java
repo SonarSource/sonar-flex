@@ -32,7 +32,7 @@ import org.sonar.flex.checks.utils.Expression;
 @Rule(key = "S1950")
 public class DuplicateSwitchCaseConditionCheck extends FlexCheck {
 
-  private Map<String, AstNode> casesByCondition = new HashMap<>();
+  private final Map<String, AstNode> casesByCondition = new HashMap<>();
 
   @Override
   public List<AstNodeType> subscribedTo() {

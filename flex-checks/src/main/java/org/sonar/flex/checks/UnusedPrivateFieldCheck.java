@@ -76,7 +76,7 @@ public class UnusedPrivateFieldCheck extends FlexCheck {
   }
 
 
-  private Deque<ClassState> classStack = new ArrayDeque<>();
+  private final Deque<ClassState> classStack = new ArrayDeque<>();
 
   @Override
   public List<AstNodeType> subscribedTo() {

@@ -31,7 +31,7 @@ import org.sonar.flex.checks.utils.MetadataTag;
 @Rule(key = "S1464")
 public class ManagedEventTagWithEventCheck extends FlexCheck {
 
-  private Map<String, Boolean> isDeclaredInEventTag = new HashMap<>();
+  private final Map<String, Boolean> isDeclaredInEventTag = new HashMap<>();
 
   @Override
   public List<AstNodeType> subscribedTo() {

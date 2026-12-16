@@ -79,7 +79,7 @@ public class UnusedPrivateFunctionCheck extends FlexCheck {
     }
   }
 
-  private Deque<ClassState> classStack = new ArrayDeque<>();
+  private final Deque<ClassState> classStack = new ArrayDeque<>();
   private boolean inClass;
 
   @Override

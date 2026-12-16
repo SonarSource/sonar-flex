@@ -45,6 +45,7 @@ jobs:
   iris:
     name: IRIS sync to SonarCloud and SonarQube.us
     needs: analyze
+    if: ${{ !cancelled() }}
     runs-on: github-ubuntu-latest-s
     permissions:
       id-token: write

@@ -20,10 +20,10 @@ import org.junit.jupiter.api.Test;
 
 import static org.fest.assertions.Assertions.assertThat;
 
-public class FlexKeywordTest {
+class FlexKeywordTest {
 
   @Test
-  public void test() {
+  void test() {
     assertThat(FlexKeyword.values().length).isEqualTo(40);
     assertThat(FlexKeyword.keywordValues().length).isEqualTo(FlexKeyword.values().length);
   }

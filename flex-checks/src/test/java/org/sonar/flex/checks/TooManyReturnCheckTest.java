@@ -19,17 +19,17 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class TooManyReturnCheckTest {
+class TooManyReturnCheckTest {
 
   private TooManyReturnCheck check = new TooManyReturnCheck();
 
   @Test
-  public void defaults() {
+  void defaults() {
     FlexVerifier.verify(new File("src/test/resources/checks/TooManyReturn.as"), check);
   }
 
   @Test
-  public void custom() {
+  void custom() {
     check.max = 2;
     FlexVerifier.verify(new File("src/test/resources/checks/TooManyReturn-custom.as"), check);
   }

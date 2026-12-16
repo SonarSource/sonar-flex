@@ -26,10 +26,10 @@ import org.junit.jupiter.api.Test;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.tuple;
 
-public class FlexCheckTest {
+class FlexCheckTest {
 
   @Test
-  public void lineIssue() {
+  void lineIssue() {
     FlexCheck check = new FlexCheck() {
       @Override
       public List<AstNodeType> subscribedTo() {
@@ -45,7 +45,7 @@ public class FlexCheckTest {
   }
 
   @Test
-  public void lineIsueWithCost() {
+  void lineIsueWithCost() {
     FlexCheck check = new FlexCheck() {
       @Override
       public List<AstNodeType> subscribedTo() {
@@ -61,7 +61,7 @@ public class FlexCheckTest {
   }
 
   @Test
-  public void fileIssue() {
+  void fileIssue() {
     FlexCheck check = new FlexCheck() {
       @Override
       public List<AstNodeType> subscribedTo() {

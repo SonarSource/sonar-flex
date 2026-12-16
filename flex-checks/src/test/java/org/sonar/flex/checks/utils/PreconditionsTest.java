@@ -21,10 +21,10 @@ import org.junit.jupiter.api.Test;
 import static org.junit.Assert.assertNull;
 import static org.junit.Assert.assertThrows;
 
-public class PreconditionsTest {
+class PreconditionsTest {
 
   @Test
-  public void test_check_state() {
+  void test_check_state() {
     Preconditions.checkState(true);
 
     IllegalStateException exception = assertThrows(IllegalStateException.class, () -> Preconditions.checkState(false));

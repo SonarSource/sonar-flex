@@ -21,10 +21,10 @@ import org.junit.jupiter.api.Test;
 import org.sonar.flex.checks.ASDocCheckTest;
 import org.sonar.flex.checks.FlexVerifier;
 
-public class ASDocClassCheckTest extends ASDocCheckTest {
+class ASDocClassCheckTest extends ASDocCheckTest {
 
   @Test
-  public void custom_only_classes_property_on() throws IllegalAccessException {
+  void custom_only_classes_property_on() throws IllegalAccessException {
     activeOnly("classes");
 
     FlexVerifier.verify(new File("src/test/resources/checks/ASDoc-classes.as"), check);

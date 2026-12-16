@@ -27,12 +27,12 @@ import org.sonar.sslr.parser.LexerlessGrammar;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.sonar.flex.checks.SyntacticEquivalence.areEquivalent;
 
-public class SyntacticEquivalenceTest {
+class SyntacticEquivalenceTest {
 
   private static final Parser<LexerlessGrammar> PARSER = FlexParser.create(StandardCharsets.UTF_8);
 
   @Test
-  public void test_areEquivalent() {
+  void test_areEquivalent() {
     assertThat(areEquivalent(expression("a"), expression("a"))).isTrue();
     assertThat(areEquivalent(expression("a"), expression("b"))).isFalse();
     assertThat(areEquivalent(expression("a"), expression("a + b"))).isFalse();

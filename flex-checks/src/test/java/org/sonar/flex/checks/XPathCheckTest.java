@@ -22,10 +22,10 @@ import org.junit.jupiter.api.Test;
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertThrows;
 
-public class XPathCheckTest {
+class XPathCheckTest {
 
   @Test
-  public void line_issue() {
+  void line_issue() {
     XPathCheck check = new XPathCheck();
     check.xpathQuery = "//IDENTIFIER[string-length(@tokenValue) >= 10]";
     check.message = "Avoid identifiers which are too long!";
@@ -34,7 +34,7 @@ public class XPathCheckTest {
   }
 
   @Test
-  public void file_issue() {
+  void file_issue() {
     XPathCheck check = new XPathCheck();
     check.xpathQuery = "count(//IDENTIFIER) > 0";
     check.message = "message!";
@@ -43,7 +43,7 @@ public class XPathCheckTest {
   }
 
   @Test
-  public void parsing_issue() {
+  void parsing_issue() {
     XPathCheck check = new XPathCheck();
     check.xpathQuery = "//IDENTIFIER[string-length(@tokenValue) >= 10]";
     check.message = "message!";
@@ -51,7 +51,7 @@ public class XPathCheckTest {
   }
 
   @Test
-  public void test_bad_regex() {
+  void test_bad_regex() {
     XPathCheck check = new XPathCheck();
     check.xpathQuery = "[a-";
     final File file = new File("src/test/resources/checks/ParsingError.as");
@@ -60,7 +60,7 @@ public class XPathCheckTest {
   }
 
   @Test
-  public void test_no_issue() {
+  void test_no_issue() {
     XPathCheck check = new XPathCheck();
     check.xpathQuery = "count(//IDENTIFIER)";
     check.message = "message!";

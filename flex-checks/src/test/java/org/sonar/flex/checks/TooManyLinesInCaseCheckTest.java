@@ -19,17 +19,17 @@ package org.sonar.flex.checks;
 import java.io.File;
 import org.junit.jupiter.api.Test;
 
-public class TooManyLinesInCaseCheckTest {
+class TooManyLinesInCaseCheckTest {
 
   private TooManyLinesInCaseCheck check = new TooManyLinesInCaseCheck();
 
   @Test
-  public void defaults(){
+  void defaults(){
     FlexVerifier.verify(new File("src/test/resources/checks/TooManyLinesInCase.as"), check);
   }
 
   @Test
-  public void custom() {
+  void custom() {
     check.max = 4;
     FlexVerifier.verify(new File("src/test/resources/checks/TooManyLinesInCase-custom.as"), check);
   }

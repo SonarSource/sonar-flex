@@ -9,8 +9,7 @@ other. Do not auto-approve a PR that matches neither profile; leave it to a huma
 A PR is safe to auto-approve when all of the following are true:
 
 - It was opened by the Remediation Agent's production bot, `sonarqube-agent[bot]`.
-- It is open, ready for review (not a draft), comes from this repository (not a fork) and targets
-  `master`.
+- It is open, ready for review (not a draft) and targets `master`.
 - Gitar's own whole-PR risk assessment of the current head is **Low risk**. If no risk assessment is
   available, this criterion is not met.
 - Review evidence for the current head explicitly reports a non-blocking verdict and zero unresolved

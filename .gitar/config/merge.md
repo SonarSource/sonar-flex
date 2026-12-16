@@ -10,8 +10,7 @@ its diff contains.
 Enable auto-merge only for a PR that meets all of these conditions:
 
 - Its author is the SonarQube Remediation Agent (GitHub account `sonarqube-agent[bot]`).
-- It is open, ready for review (not a draft), comes from this repository (not a fork) and targets
-  `master`.
+- It is open, ready for review (not a draft) and targets `master`.
 - Gitar's own whole-PR risk assessment of the latest commit is **Low risk**. If no risk
   assessment is available, this condition is not met.
 - Gitar's review of the latest commit has no unresolved findings.

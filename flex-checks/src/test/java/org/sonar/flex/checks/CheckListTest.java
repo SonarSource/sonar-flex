@@ -49,7 +49,10 @@ class CheckListTest {
   /**
    * Enforces that each check has plain_text_header, name and description.
    */
+  // RulesDefinition.NewRule#setMarkdownDescription is deprecated for removal, but it is used here
+  // on purpose: it throws IllegalStateException when the @Rule annotation already declared an HTML description.
   @Test
+  @SuppressWarnings("removal")
   void test() throws IOException {
     List<Class<?>> checks = CheckList.getChecks();
 

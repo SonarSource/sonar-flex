@@ -5,8 +5,47 @@ on:
   workflow_dispatch:
 
 jobs:
+  analyze:
+    name: Analyze in ${{ matrix.name }}
+    runs-on: github-ubuntu-latest-s
+    permissions:
+      id-token: write
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: SonarQube Cloud
+            sonar-platform: sqc-eu
+          - name: SonarQube.us
+            sonar-platform: sqc-us
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Setup mise
+        uses: step-security/mise-action@1ea2c048e3d69e11e4febe8f344b9f2ee81da07a # v5.6.0
+        with:
+          version: 2026.9.12
+
+      # The primary project is on Next under another key (org.sonarsource.flex:flex), so no shadow scan: it uses one key everywhere.
+      - name: Analyze
+        uses: SonarSource/ci-github-actions/build-maven@v2
+        with:
+          deploy: false
+          maven-args: >-
+            -Pcoverage -Pcoverage-report -Dcommercial -T1C
+            -Dsonar.projectKey=SonarSource_sonar-flex -Dsonar.organization=sonarsource
+          sonar-platform: ${{ matrix.sonar-platform }}
+          secretless: false
+          artifactory-reader-role: private-reader
+
   iris:
     name: IRIS sync to SonarCloud and SonarQube.us
+    needs: analyze
+    if: ${{ !cancelled() }}
     runs-on: github-ubuntu-latest-s
     permissions:
       id-token: write

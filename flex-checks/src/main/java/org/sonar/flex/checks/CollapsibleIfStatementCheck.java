@@ -59,7 +59,7 @@ public class CollapsibleIfStatementCheck extends FlexCheck {
 
       if (singleStatementChild.is(FlexGrammar.STATEMENT) && singleStatementChild.getFirstChild().is(FlexGrammar.IF_STATEMENT)) {
         AstNode ifNode = singleStatementChild.getFirstChild();
-        return !hasElseClause(ifNode) ? ifNode : null;
+        return hasElseClause(ifNode) ? null : ifNode;
       }
     }
     return null;

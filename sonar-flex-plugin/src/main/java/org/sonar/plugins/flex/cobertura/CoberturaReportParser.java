@@ -135,8 +135,8 @@ public class CoberturaReportParser {
    */
   private static class StaxParser {
 
-    private XmlStreamHandler streamHandler;
-    private SMInputFactory inf;
+    private final XmlStreamHandler streamHandler;
+    private final SMInputFactory inf;
 
     public StaxParser(XmlStreamHandler streamHandler) {
       this.streamHandler = streamHandler;

@@ -34,7 +34,7 @@ import org.sonar.flex.checks.utils.Function;
 public class ConstructorCallsDispatchEventCheck extends FlexCheck {
 
   boolean isInClass;
-  private Deque<ClassState> classStack = new ArrayDeque<>();
+  private final Deque<ClassState> classStack = new ArrayDeque<>();
 
   private static class ClassState {
     String className;

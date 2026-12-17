@@ -27,7 +27,7 @@ import org.sonar.flex.FlexCheck;
 import org.sonar.flex.FlexGrammar;
 
 public abstract class ConditionalStructureCheckBase extends FlexCheck {
-  private Set<AstNode> visitedIfStatements = new HashSet<>();
+  private final Set<AstNode> visitedIfStatements = new HashSet<>();
   @Override
   public void visitFile(@Nullable AstNode node) {
     visitedIfStatements.clear();

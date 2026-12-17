@@ -76,8 +76,8 @@ public class ASDocCheck extends FlexCheck {
     type = "BOOLEAN")
   public boolean methodReturn = DEFAULT_METHOD_RETURN;
 
-  private ASDocClassCheck classChecker = new ASDocClassCheck();
-  private ASDocMemberCheck memberChecker = new ASDocMemberCheck();
+  private final ASDocClassCheck classChecker = new ASDocClassCheck();
+  private final ASDocMemberCheck memberChecker = new ASDocMemberCheck();
 
   @Override
   public List<AstNodeType> subscribedTo() {

@@ -39,7 +39,7 @@ import org.sonar.flex.checks.utils.Preconditions;
 @Rule(key = "S1172")
 public class UnusedFunctionParametersCheck extends FlexCheck {
 
-  private Deque<Boolean> classes = new ArrayDeque<>();
+  private final Deque<Boolean> classes = new ArrayDeque<>();
 
   private static class Scope {
     private final Scope outerScope;

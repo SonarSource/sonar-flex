@@ -38,7 +38,7 @@ public class FunctionNameCheck extends FlexCheck {
 
   private static final String DEFAULT = "^[a-z][a-zA-Z0-9]*$";
   private Pattern pattern = null;
-  private Deque<String> classes = new ArrayDeque<>();
+  private final Deque<String> classes = new ArrayDeque<>();
 
   @RuleProperty(
     key = "format",

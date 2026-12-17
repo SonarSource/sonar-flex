@@ -66,7 +66,7 @@ public class FlexRegularExpressionLiteralChannel extends Channel<Lexer> {
     // Ditto binary operand.
     "*")));
 
-  private static final String[] ENDS = new String[] {
+  private static final String[] ENDS = {
     // ! prefix operator operand cannot start with a division
     "!",
     // % second binary operand cannot start with a division

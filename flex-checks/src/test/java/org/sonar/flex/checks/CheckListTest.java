@@ -31,7 +31,7 @@ import org.sonar.api.server.rule.RulesDefinition;
 import org.sonar.api.server.rule.RulesDefinitionAnnotationLoader;
 
 import static org.assertj.core.api.Assertions.assertThat;
-import static org.assertj.core.api.Assertions.fail;
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
 
 class CheckListTest {
 
@@ -49,7 +49,10 @@ class CheckListTest {
   /**
    * Enforces that each check has plain_text_header, name and description.
    */
+  // RulesDefinition.NewRule#setMarkdownDescription is deprecated for removal, but it is used here
+  // on purpose: it throws IllegalStateException when the @Rule annotation already declared an HTML description.
   @Test
+  @SuppressWarnings("removal")
   void test() throws IOException {
     List<Class<?>> checks = CheckList.getChecks();
 
@@ -70,12 +73,10 @@ class CheckListTest {
           .overridingErrorMessage("No description for " + rule.key())
           .isNotNull();
 
-      try {
-        rule.setMarkdownDescription("-42");
-      } catch (IllegalStateException e) {
-        // it means that the html description was already set in Rule annotation
-        fail("Description of " + rule.key() + " should be in separate file");
-      }
+      // it should not throw IllegalStateException, otherwise it means that the html description
+      // was already set in Rule annotation
+      assertDoesNotThrow(() -> rule.setMarkdownDescription("-42"),
+          "Description of " + rule.key() + " should be in separate file");
       ruleKeys.add(rule.key());
     }
     Set<String> nonLinkedFiles = Files.list(Paths.get("src/main/resources/org/sonar/l10n/flex/rules/flex"))

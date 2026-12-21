@@ -29,7 +29,7 @@ import org.sonar.flex.FlexGrammar;
 @Rule(key = "S107")
 public class FunctionWithTooManyParametersCheck extends FlexCheck {
 
-  private static final int DEFAULT = 7;
+  private static final int DEFAULT = 4;
   @RuleProperty(
     key = "max",
     description = "Maximum authorized number of parameters",

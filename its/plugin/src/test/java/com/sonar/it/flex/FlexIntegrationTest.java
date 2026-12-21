@@ -23,10 +23,8 @@ import org.junit.Assume;
 import org.junit.BeforeClass;
 import org.junit.ClassRule;
 import org.junit.Test;
-import org.sonarqube.ws.Measures;
 
 import static com.sonar.it.flex.Tests.getComponent;
-import static com.sonar.it.flex.Tests.getMeasure;
 import static com.sonar.it.flex.Tests.getMeasureAsDouble;
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -85,12 +83,6 @@ public class FlexIntegrationTest {
     assertThat(getProjectMeasureAsDouble("duplicated_files")).isZero();
 
     assertThat(getProjectMeasureAsDouble("complexity")).isEqualTo(1018);
-
-
-    // SONARPLUGINS-670: Different number of violations reported on different OSs
-    // 216 on Linux, 217 on Windows
-    // TODO we should be sure that numbers are stable, whereas this is not the case, because profile may change
-    // assertThat(getProjectMeasure("violations"), anyOf(is(217), is(216)));
   }
 
   @Test
@@ -111,10 +103,6 @@ public class FlexIntegrationTest {
     assertThat(getModuleMeasureAsDouble("duplicated_files")).isZero();
 
     assertThat(getModuleMeasureAsDouble("complexity")).isEqualTo(639d);
-
-
-    // TODO we should be sure that numbers are stable, whereas this is not the case, because profile may change
-    // assertThat(getModuleMeasure("violations")).isEqualTo(114);
   }
 
   @Test
@@ -144,9 +132,6 @@ public class FlexIntegrationTest {
     assertThat(getPackageMeasureAsDouble("duplicated_blocks")).isZero();
     assertThat(getPackageMeasureAsDouble("duplicated_lines_density")).isZero();
     assertThat(getPackageMeasureAsDouble("duplicated_files")).isZero();
-
-    // TODO we should be sure that numbers are stable, whereas this is not the case, because profile may change
-    // assertThat(getPackageMeasure("violations")).isEqualTo(93);
   }
 
   @Test
@@ -166,23 +151,12 @@ public class FlexIntegrationTest {
     assertThat(getFileMeasureAsDouble("duplicated_lines_density")).isZero();
 
     assertThat(getFileMeasureAsDouble("complexity")).isEqualTo(18d);
-
-    // TODO we should be sure that numbers are stable, whereas this is not the case, because profile may change
-    // assertThat(getFileMeasure("violations")).isEqualTo(24);
   }
 
   /* Helper methods */
 
-  private Measures.Measure getProjectMeasure(String metricKey) {
-    return getMeasure(PROJECT_AS3COMMONS, metricKey);
-  }
-
   private Double getProjectMeasureAsDouble(String metricKey) {
     return getMeasureAsDouble(PROJECT_AS3COMMONS, metricKey);
-  }
-
-  private Measures.Measure getModuleMeasure(String metricKey) {
-    return getMeasure(MODULE_COMMONS_LANG, metricKey);
   }
 
   private Double getModuleMeasureAsDouble(String metricKey) {

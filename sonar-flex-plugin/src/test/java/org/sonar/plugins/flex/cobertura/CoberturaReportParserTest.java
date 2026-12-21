@@ -28,10 +28,10 @@ class CoberturaReportParserTest {
 
   @Test
   void invalidXmlFile() {
+    File invalidXmlFile = new File("src/test/resources/org/sonar/plugins/flex/cobertura/coverage-invalid.xml");
+    SensorContextTester sensorContextTester = SensorContextTester.create(new File("."));
     IllegalStateException e = assertThrows(IllegalStateException.class, () ->
-      CoberturaReportParser.parseReport(
-        new File("src/test/resources/org/sonar/plugins/flex/cobertura/coverage-invalid.xml"),
-        SensorContextTester.create(new File("."))));
+      CoberturaReportParser.parseReport(invalidXmlFile, sensorContextTester));
     assertTrue(e.getMessage().startsWith("com.ctc.wstx.exc.WstxEOFException: Unexpected EOF; was expecting a close tag for element " +
       "<coverage>"));
     assertTrue(e.getMessage().endsWith(" at [row,col {unknown-source}]: [5,0]"));
@@ -39,10 +39,10 @@ class CoberturaReportParserTest {
 
   @Test
   void nonExistingFile() {
+    File nonExistingFile = new File("fakeFile.xml");
+    SensorContextTester sensorContextTester = SensorContextTester.create(new File("."));
     IllegalStateException e = assertThrows(IllegalStateException.class, () ->
-      CoberturaReportParser.parseReport(
-        new File("fakeFile.xml"),
-        SensorContextTester.create(new File("."))));
+      CoberturaReportParser.parseReport(nonExistingFile, sensorContextTester));
     assertTrue(e.getMessage().startsWith("javax.xml.stream.XMLStreamException: java.io.FileNotFoundException: fakeFile.xml"));
   }
 }

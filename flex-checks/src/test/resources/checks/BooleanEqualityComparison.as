@@ -1,4 +1,4 @@
-if (booleanVariable == true) {  // Noncompliant
+if (booleanVariable == true) {  // Noncompliant {{Compare the expression directly instead of comparing it with a boolean literal.}}
 }
 if (booleanVariable != true) {  // Noncompliant
 }

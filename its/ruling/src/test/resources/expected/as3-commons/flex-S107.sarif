@@ -17,7 +17,919 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 8 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-aop/src/main/actionscript/org/as3commons/aop/intercept/invocation/impl/MethodInvocationWithInterceptors.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 43,
+            "startColumn" : 1,
+            "endLine" : 43,
+            "endColumn" : 149
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-aop/src/main/actionscript/org/as3commons/aop/intercept/invocation/impl/SetterInvocationWithInterceptors.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 47,
+            "startColumn" : 1,
+            "endLine" : 47,
+            "endColumn" : 150
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-asblocks/src/main/actionscript/org/as3commons/asblocks/impl/ASTUtils.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 408,
+            "startColumn" : 1,
+            "endLine" : 408,
+            "endColumn" : 52
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-async-flex/src/main/actionscript/org/as3commons/async/command/IApplicationBootstrapper.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 62,
+            "startColumn" : 1,
+            "endLine" : 62,
+            "endColumn" : 217
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-async-flex/src/main/actionscript/org/as3commons/async/command/impl/DefaultApplicationBootstrapper.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 66,
+            "startColumn" : 1,
+            "endLine" : 66,
+            "endColumn" : 225
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-async-flex/src/main/actionscript/org/as3commons/async/operation/impl/LoadStyleModuleOperation.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 51,
+            "startColumn" : 1,
+            "endLine" : 51,
+            "endColumn" : 210
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-async-flex/src/main/actionscript/org/as3commons/async/operation/impl/LoadStyleModuleOperation.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 76,
+            "startColumn" : 1,
+            "endLine" : 76,
+            "endColumn" : 178
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-async/src/main/actionscript/org/as3commons/async/operation/IOperationHandler.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 25,
+            "startColumn" : 1,
+            "endLine" : 25,
+            "endColumn" : 174
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-async/src/main/actionscript/org/as3commons/async/operation/impl/MockOperation.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 43,
+            "startColumn" : 1,
+            "endLine" : 43,
+            "endColumn" : 153
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-async/src/main/actionscript/org/as3commons/async/operation/impl/MockOperation.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 48,
+            "startColumn" : 1,
+            "endLine" : 48,
+            "endColumn" : 131
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-async/src/main/actionscript/org/as3commons/async/operation/impl/OperationHandler.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 125,
+            "startColumn" : 1,
+            "endLine" : 125,
+            "endColumn" : 182
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-async/src/main/actionscript/org/as3commons/async/task/event/TaskEvent.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 70,
+            "startColumn" : 1,
+            "endLine" : 70,
+            "endColumn" : 126
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/abc/ByteCodeErrorEvent.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 12,
+            "startColumn" : 1,
+            "endLine" : 12,
+            "endColumn" : 147
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/emit/event/AccessorBuilderEvent.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 33,
+            "startColumn" : 1,
+            "endLine" : 33,
+            "endColumn" : 205
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/emit/impl/AbcBuilder.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 348,
+            "startColumn" : 1,
+            "endLine" : 348,
+            "endColumn" : 191
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/emit/impl/ClassBuilder.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 350,
+            "startColumn" : 1,
+            "endLine" : 350,
+            "endColumn" : 148
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/emit/impl/PackageBuilder.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 172,
+            "startColumn" : 1,
+            "endLine" : 172,
+            "endColumn" : 154
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/emit/impl/PropertyBuilder.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 191,
+            "startColumn" : 1,
+            "endLine" : 191,
+            "endColumn" : 148
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/interception/IMethodInvocationInterceptor.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 35,
+            "startColumn" : 1,
+            "endLine" : 35,
+            "endColumn" : 130
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/interception/impl/BasicMethodInvocation.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 40,
+            "startColumn" : 1,
+            "endLine" : 40,
+            "endColumn" : 130
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/interception/impl/BasicMethodInvocation.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 53,
+            "startColumn" : 1,
+            "endLine" : 53,
+            "endColumn" : 135
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/interception/impl/BasicMethodInvocationInterceptor.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 43,
+            "startColumn" : 1,
+            "endLine" : 43,
+            "endColumn" : 140
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/IAccessorProxyFactory.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 42,
+            "startColumn" : 1,
+            "endLine" : 42,
+            "endColumn" : 177
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/event/ProxyCreationEvent.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 33,
+            "startColumn" : 1,
+            "endLine" : 33,
+            "endColumn" : 152
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/event/ProxyFactoryBuildEvent.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 81,
+            "startColumn" : 1,
+            "endLine" : 81,
+            "endColumn" : 201
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/event/ProxyFactoryEvent.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 44,
+            "startColumn" : 1,
+            "endLine" : 44,
+            "endColumn" : 206
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/impl/AccessorProxyFactory.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 73,
+            "startColumn" : 1,
+            "endLine" : 73,
+            "endColumn" : 185
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/impl/AccessorProxyFactory.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 148,
+            "startColumn" : 1,
+            "endLine" : 148,
+            "endColumn" : 184
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/impl/AccessorProxyFactory.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 164,
+            "startColumn" : 1,
+            "endLine" : 164,
+            "endColumn" : 184
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/impl/AccessorProxyFactory.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 190,
+            "startColumn" : 1,
+            "endLine" : 190,
+            "endColumn" : 171
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/impl/AccessorProxyFactory.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 263,
+            "startColumn" : 1,
+            "endLine" : 263,
+            "endColumn" : 205
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/proxy/impl/ProxyFactory.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 573,
+            "startColumn" : 1,
+            "endLine" : 573,
+            "endColumn" : 200
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/reflect/ByteCodeAccessor.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 32,
+            "startColumn" : 1,
+            "endLine" : 32,
+            "endColumn" : 188
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/reflect/ByteCodeConstant.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 26,
+            "startColumn" : 1,
+            "endLine" : 26,
+            "endColumn" : 140
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/reflect/ByteCodeMethod.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 36,
+            "startColumn" : 1,
+            "endLine" : 36,
+            "endColumn" : 187
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/reflect/ByteCodeVariable.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 26,
+            "startColumn" : 1,
+            "endLine" : 26,
+            "endColumn" : 140
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/reflect/ClassMetadataDeserializer.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 82,
+            "startColumn" : 1,
+            "endLine" : 82,
+            "endColumn" : 187
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/reflect/PlayerGlobalData.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 117,
+            "startColumn" : 1,
+            "endLine" : 117,
+            "endColumn" : 159
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 8 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -41,7 +953,607 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/reflect/ReflectionDeserializer.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 514,
+            "startColumn" : 1,
+            "endLine" : 514,
+            "endColumn" : 178
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/util/OpcodeIO.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 106,
+            "startColumn" : 1,
+            "endLine" : 106,
+            "endColumn" : 159
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/util/OpcodeIO.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 202,
+            "startColumn" : 1,
+            "endLine" : 202,
+            "endColumn" : 180
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/main/actionscript/org/as3commons/bytecode/util/OpcodeIO.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 313,
+            "startColumn" : 1,
+            "endLine" : 313,
+            "endColumn" : 189
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/test/actionscript/org/as3commons/bytecode/testclasses/EventDispatcherSubclass.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 27,
+            "startColumn" : 1,
+            "endLine" : 27,
+            "endColumn" : 163
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/test/actionscript/org/as3commons/bytecode/testclasses/EventDispatcherSubclass2.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 27,
+            "startColumn" : 1,
+            "endLine" : 27,
+            "endColumn" : 163
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/test/actionscript/org/as3commons/bytecode/testclasses/interceptors/MethodInvocationInterceptorImpl.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 26,
+            "startColumn" : 1,
+            "endLine" : 26,
+            "endColumn" : 144
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-bytecode/src/test/resources/assets/template/MethodInvocation.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 31,
+            "startColumn" : 1,
+            "endLine" : 31,
+            "endColumn" : 136
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/ArrayListFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 308,
+            "startColumn" : 1,
+            "endLine" : 308,
+            "endColumn" : 166
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/LinkedMapFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 279,
+            "startColumn" : 1,
+            "endLine" : 279,
+            "endColumn" : 166
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/LinkedMapFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 314,
+            "startColumn" : 1,
+            "endLine" : 314,
+            "endColumn" : 20
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/LinkedSetFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 235,
+            "startColumn" : 1,
+            "endLine" : 235,
+            "endColumn" : 166
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/MapFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 165,
+            "startColumn" : 1,
+            "endLine" : 165,
+            "endColumn" : 166
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/SetFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 142,
+            "startColumn" : 1,
+            "endLine" : 142,
+            "endColumn" : 166
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/SortedListFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 204,
+            "startColumn" : 1,
+            "endLine" : 204,
+            "endColumn" : 166
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/SortedMapFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 121,
+            "startColumn" : 1,
+            "endLine" : 121,
+            "endColumn" : 166
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/SortedMapFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 170,
+            "startColumn" : 1,
+            "endLine" : 170,
+            "endColumn" : 20
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/SortedSetFx.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 133,
+            "startColumn" : 1,
+            "endLine" : 133,
+            "endColumn" : 166
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/fx/events/ListEvent.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 67,
+            "startColumn" : 1,
+            "endLine" : 67,
+            "endColumn" : 21
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/iterators/RecursiveFilterIterator.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 119,
+            "startColumn" : 1,
+            "endLine" : 119,
+            "endColumn" : 25
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-collections/src/main/actionscript/org/as3commons/collections/iterators/RecursiveFilterIterator2.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 128,
+            "startColumn" : 1,
+            "endLine" : 128,
+            "endColumn" : 25
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-eventbus/src/main/actionscript/org/as3commons/eventbus/impl/EventBus.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 465,
+            "startColumn" : 1,
+            "endLine" : 465,
+            "endColumn" : 166
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-eventbus/src/main/actionscript/org/as3commons/eventbus/impl/EventBus.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 550,
+            "startColumn" : 1,
+            "endLine" : 550,
+            "endColumn" : 145
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-eventbus/src/main/actionscript/org/as3commons/eventbus/impl/SimpleEventBus.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 280,
+            "startColumn" : 1,
+            "endLine" : 280,
+            "endColumn" : 157
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-lang/src/main/actionscript/org/as3commons/lang/ClassUtils.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 278,
+            "startColumn" : 1,
+            "endLine" : 278,
+            "endColumn" : 167
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -65,7 +1577,31 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-logging/src/main/actionscript/org/as3commons/logging/setup/HierarchicalSetup.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 138,
+            "startColumn" : 1,
+            "endLine" : 138,
+            "endColumn" : 84
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -89,7 +1625,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -113,7 +1649,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -137,7 +1673,31 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-logging/src/main/actionscript/org/as3commons/logging/setup/target/AbstractClassicTarget.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 50,
+            "startColumn" : 1,
+            "endLine" : 50,
+            "endColumn" : 123
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -161,7 +1721,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -185,7 +1745,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -209,7 +1769,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -233,7 +1793,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -257,7 +1817,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -281,7 +1841,31 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-logging/src/main/actionscript/org/as3commons/logging/setup/target/ChainsawGateway.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 57,
+            "startColumn" : 1,
+            "endLine" : 57,
+            "endColumn" : 94
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -305,7 +1889,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -329,7 +1913,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -353,7 +1937,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -377,7 +1961,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -401,7 +1985,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -425,7 +2009,31 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-logging/src/main/actionscript/org/as3commons/logging/setup/target/FirebugTarget.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 172,
+            "startColumn" : 1,
+            "endLine" : 172,
+            "endColumn" : 79
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -449,7 +2057,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -473,7 +2081,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -497,7 +2105,31 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-logging/src/main/actionscript/org/as3commons/logging/setup/target/LSHttpTarget.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 79,
+            "startColumn" : 1,
+            "endLine" : 79,
+            "endColumn" : 76
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -521,7 +2153,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -545,7 +2177,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -569,7 +2201,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -593,7 +2225,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 11 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 11 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -617,7 +2249,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -641,7 +2273,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -665,7 +2297,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -689,7 +2321,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -713,7 +2345,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -737,7 +2369,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -761,7 +2393,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -785,7 +2417,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -809,7 +2441,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -833,7 +2465,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -857,7 +2489,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -881,7 +2513,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -905,7 +2537,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -929,7 +2561,31 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-logging/src/main/actionscript/org/as3commons/logging/setup/target/XMLSocketGateway.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 66,
+            "startColumn" : 1,
+            "endLine" : 66,
+            "endColumn" : 134
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -953,7 +2609,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -977,7 +2633,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1001,7 +2657,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1025,7 +2681,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1049,7 +2705,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1073,7 +2729,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1097,7 +2753,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1121,7 +2777,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1145,7 +2801,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1169,7 +2825,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1193,7 +2849,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1217,7 +2873,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1241,7 +2897,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1265,7 +2921,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1289,7 +2945,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1313,7 +2969,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1337,7 +2993,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 15 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 15 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1361,7 +3017,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "This function has 9 parameters, which is greater than the 7 authorized."
+        "text" : "This function has 9 parameters, which is greater than the 4 authorized."
       },
       "locations" : [ {
         "id" : -1,
@@ -1375,6 +3031,486 @@
             "startColumn" : 1,
             "endLine" : 496,
             "endColumn" : 187
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-logging/src/test/actionscript/perf/As3CommonsPeformance.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 54,
+            "startColumn" : 1,
+            "endLine" : 54,
+            "endColumn" : 148
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/AbstractMember.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 53,
+            "startColumn" : 1,
+            "endLine" : 53,
+            "endColumn" : 195
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/AbstractMember.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 61,
+            "startColumn" : 1,
+            "endLine" : 61,
+            "endColumn" : 187
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/AbstractMember.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 102,
+            "startColumn" : 1,
+            "endLine" : 102,
+            "endColumn" : 163
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/Accessor.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 53,
+            "startColumn" : 1,
+            "endLine" : 53,
+            "endColumn" : 201
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/Accessor.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 61,
+            "startColumn" : 1,
+            "endLine" : 61,
+            "endColumn" : 193
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/Accessor.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 81,
+            "startColumn" : 1,
+            "endLine" : 81,
+            "endColumn" : 182
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/Constant.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 40,
+            "startColumn" : 1,
+            "endLine" : 40,
+            "endColumn" : 176
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/Constant.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 58,
+            "startColumn" : 1,
+            "endLine" : 58,
+            "endColumn" : 157
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/Field.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 38,
+            "startColumn" : 1,
+            "endLine" : 38,
+            "endColumn" : 156
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/JSONTypeProvider.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 229,
+            "startColumn" : 1,
+            "endLine" : 229,
+            "endColumn" : 182
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/Method.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 57,
+            "startColumn" : 1,
+            "endLine" : 57,
+            "endColumn" : 179
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/Variable.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 40,
+            "startColumn" : 1,
+            "endLine" : 40,
+            "endColumn" : 178
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 6 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/Variable.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 59,
+            "startColumn" : 1,
+            "endLine" : 59,
+            "endColumn" : 159
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-reflect/src/main/actionscript/org/as3commons/reflect/XmlTypeProvider.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 148,
+            "startColumn" : 1,
+            "endLine" : 148,
+            "endColumn" : 153
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-swc/src/main/actionscript/org/as3commons/swc/SWCVersions.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 34,
+            "startColumn" : 1,
+            "endLine" : 34,
+            "endColumn" : 187
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-ui/src/main/actionscript/org/as3commons/ui/layer/tooltip/ToolTipAdapter.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 212,
+            "startColumn" : 1,
+            "endLine" : 212,
+            "endColumn" : 132
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 7 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-ui/src/main/actionscript/org/as3commons/ui/layout/debugger/LayoutDebugger.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 124,
+            "startColumn" : 1,
+            "endLine" : 124,
+            "endColumn" : 21
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-zip/src/main/actionscript/org/as3commons/zip/IZip.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 32,
+            "startColumn" : 1,
+            "endLine" : 32,
+            "endColumn" : 130
+          }
+        }
+      } ],
+      "rank" : -1.0
+    }, {
+      "ruleId" : "flex:S107",
+      "ruleIndex" : -1,
+      "kind" : "fail",
+      "level" : "warning",
+      "message" : {
+        "text" : "This function has 5 parameters, which is greater than the 4 authorized."
+      },
+      "locations" : [ {
+        "id" : -1,
+        "physicalLocation" : {
+          "artifactLocation" : {
+            "uri" : "as3-commons:as3-commons-zip/src/main/actionscript/org/as3commons/zip/Zip.as",
+            "index" : -1
+          },
+          "region" : {
+            "startLine" : 368,
+            "startColumn" : 1,
+            "endLine" : 368,
+            "endColumn" : 138
           }
         }
       } ],

@@ -36,7 +36,7 @@ public class BooleanEqualityComparisonCheck extends FlexCheck {
   @Override
   public void visitNode(AstNode astNode) {
     if (hasBooleanLiteralOperand(astNode.getFirstChild(FlexGrammar.EQUALITY_OPERATOR).getNextAstNode())) {
-      addIssue("Remove the unnecessary boolean comparison to simplify this expression.", astNode);
+      addIssue("Compare the expression directly instead of comparing it with a boolean literal.", astNode);
     }
   }
 

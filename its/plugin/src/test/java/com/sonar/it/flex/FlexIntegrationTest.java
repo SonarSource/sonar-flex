@@ -23,10 +23,8 @@ import org.junit.Assume;
 import org.junit.BeforeClass;
 import org.junit.ClassRule;
 import org.junit.Test;
-import org.sonarqube.ws.Measures;
 
 import static com.sonar.it.flex.Tests.getComponent;
-import static com.sonar.it.flex.Tests.getMeasure;
 import static com.sonar.it.flex.Tests.getMeasureAsDouble;
 import static org.assertj.core.api.Assertions.assertThat;
 
@@ -157,16 +155,8 @@ public class FlexIntegrationTest {
 
   /* Helper methods */
 
-  private Measures.Measure getProjectMeasure(String metricKey) {
-    return getMeasure(PROJECT_AS3COMMONS, metricKey);
-  }
-
   private Double getProjectMeasureAsDouble(String metricKey) {
     return getMeasureAsDouble(PROJECT_AS3COMMONS, metricKey);
-  }
-
-  private Measures.Measure getModuleMeasure(String metricKey) {
-    return getMeasure(MODULE_COMMONS_LANG, metricKey);
   }
 
   private Double getModuleMeasureAsDouble(String metricKey) {

@@ -85,12 +85,6 @@ public class FlexIntegrationTest {
     assertThat(getProjectMeasureAsDouble("duplicated_files")).isZero();
 
     assertThat(getProjectMeasureAsDouble("complexity")).isEqualTo(1018);
-
-
-    // SONARPLUGINS-670: Different number of violations reported on different OSs
-    // 216 on Linux, 217 on Windows
-    // TODO we should be sure that numbers are stable, whereas this is not the case, because profile may change
-    // assertThat(getProjectMeasure("violations"), anyOf(is(217), is(216)));
   }
 
   @Test
@@ -111,10 +105,6 @@ public class FlexIntegrationTest {
     assertThat(getModuleMeasureAsDouble("duplicated_files")).isZero();
 
     assertThat(getModuleMeasureAsDouble("complexity")).isEqualTo(639d);
-
-
-    // TODO we should be sure that numbers are stable, whereas this is not the case, because profile may change
-    // assertThat(getModuleMeasure("violations")).isEqualTo(114);
   }
 
   @Test
@@ -144,9 +134,6 @@ public class FlexIntegrationTest {
     assertThat(getPackageMeasureAsDouble("duplicated_blocks")).isZero();
     assertThat(getPackageMeasureAsDouble("duplicated_lines_density")).isZero();
     assertThat(getPackageMeasureAsDouble("duplicated_files")).isZero();
-
-    // TODO we should be sure that numbers are stable, whereas this is not the case, because profile may change
-    // assertThat(getPackageMeasure("violations")).isEqualTo(93);
   }
 
   @Test
@@ -166,9 +153,6 @@ public class FlexIntegrationTest {
     assertThat(getFileMeasureAsDouble("duplicated_lines_density")).isZero();
 
     assertThat(getFileMeasureAsDouble("complexity")).isEqualTo(18d);
-
-    // TODO we should be sure that numbers are stable, whereas this is not the case, because profile may change
-    // assertThat(getFileMeasure("violations")).isEqualTo(24);
   }
 
   /* Helper methods */

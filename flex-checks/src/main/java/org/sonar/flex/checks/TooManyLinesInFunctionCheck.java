@@ -30,7 +30,7 @@ import org.sonar.flex.metrics.FileLinesVisitor;
 @Rule(key = "S138")
 public class TooManyLinesInFunctionCheck extends FlexCheck {
 
-  private static final int DEFAULT = 100;
+  private static final int DEFAULT = 200;
 
   @RuleProperty(
     key = "max",

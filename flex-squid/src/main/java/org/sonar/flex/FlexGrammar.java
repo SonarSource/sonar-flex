@@ -451,6 +451,15 @@ public enum FlexGrammar implements GrammarRuleKey {
   }
 
   private static void expressions(LexerlessGrammarBuilder b) {
+    identifierExpressions(b);
+    primaryExpressions(b);
+    assignmentExpressions(b);
+    postfixAndNewExpressions(b);
+    unaryAndBinaryExpressions(b);
+    conditionalAndListExpressions(b);
+  }
+
+  private static void identifierExpressions(LexerlessGrammarBuilder b) {
     // Identifiers
     b.rule(IDENTIFIER).is(b.firstOf(
       DYNAMIC,
@@ -489,7 +498,9 @@ public enum FlexGrammar implements GrammarRuleKey {
       b.sequence(AT_SIGN, BRACKETS),
       b.sequence(AT_SIGN, NON_ATTRIBUTE_QUALIFIED_IDENTIFIER),
       NON_ATTRIBUTE_QUALIFIED_IDENTIFIER));
+  }
 
+  private static void primaryExpressions(LexerlessGrammarBuilder b) {
     b.rule(PRIMARY_EXPR).is(b.firstOf(
       NULL,
       TRUE,
@@ -527,7 +538,9 @@ public enum FlexGrammar implements GrammarRuleKey {
     b.rule(ARRAY_INITIALISER).is(LBRAKET, b.optional(ELEMENT_LIST), RBRAKET);
     b.rule(ELEMENT_LIST).is(b.optional(COMMA), LITERAL_ELEMENT, b.zeroOrMore(COMMA, LITERAL_ELEMENT), b.optional(COMMA));
     b.rule(LITERAL_ELEMENT).is(ASSIGNMENT_EXPR);
+  }
 
+  private static void assignmentExpressions(LexerlessGrammarBuilder b) {
     // Assignement expressions
     b.rule(ASSIGNMENT_EXPR).is(b.firstOf(
       b.sequence(POSTFIX_EXPR, ASSIGNMENT_OPERATOR, ASSIGNMENT_EXPR),
@@ -538,7 +551,9 @@ public enum FlexGrammar implements GrammarRuleKey {
     b.rule(ASSIGNMENT_OPERATOR).is(b.firstOf(EQUAL1, COMPOUND_ASSIGNMENT, LOGICAL_ASSIGNMENT));
     b.rule(COMPOUND_ASSIGNMENT).is(b.firstOf(STAR_EQU, DIV_EQU, MOD_EQU, PLUS_EQU, MINUS_EQU, SL_EQU, SR_EQU, SR_EQU2, AND_EQU, XOR_EQU, OR_EQU));
     b.rule(LOGICAL_ASSIGNMENT).is(b.firstOf(ANDAND_EQU, XORXOR_EQU, OROR_EQU));
+  }
 
+  private static void postfixAndNewExpressions(LexerlessGrammarBuilder b) {
     // Super expression
     b.rule(SUPER_EXPR).is(b.firstOf(
       b.sequence(SUPER, ARGUMENTS),
@@ -585,7 +600,9 @@ public enum FlexGrammar implements GrammarRuleKey {
 
     // Call expresions
     b.rule(ARGUMENTS).is(LPARENTHESIS, b.optional(LIST_EXPRESSION), RPARENTHESIS);
+  }
 
+  private static void unaryAndBinaryExpressions(LexerlessGrammarBuilder b) {
     // Unary expression
     b.rule(UNARY_EXPR).is(b.firstOf(
       b.sequence(b.firstOf(DELETE, DOUBLE_PLUS, DOUBLE_MINUS), POSTFIX_EXPR),
@@ -640,7 +657,9 @@ public enum FlexGrammar implements GrammarRuleKey {
       /* ActionScript 2: */
       b.sequence(SPACING, "or", b.nextNot(IDENTIFIER_PART))
     ));
+  }
 
+  private static void conditionalAndListExpressions(LexerlessGrammarBuilder b) {
     // Conditional expression
     b.rule(CONDITIONAL_EXPR).is(LOGICAL_OR_EXPR, b.optional(QUERY, ASSIGNMENT_EXPR, COLON, ASSIGNMENT_EXPR)).skipIfOneChild();
     b.rule(CONDITIONAL_EXPR_NO_IN).is(LOGICAL_OR_EXPR_NO_IN, b.optional(QUERY, ASSIGNMENT_EXPR_NO_IN, COLON, ASSIGNMENT_EXPR_NO_IN)).skipIfOneChild();
